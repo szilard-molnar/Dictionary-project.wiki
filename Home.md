@@ -1,0 +1,2 @@
+Welcome to the Dictionary-project wiki!
+`<blockquote class="imgur-embed-pub" lang="en" data-id="a/kwj5WNm"><a href="//imgur.com/a/kwj5WNm"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>`
